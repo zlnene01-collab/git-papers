@@ -1,6 +1,11 @@
 # My Collaborative Journal Paper
 
+
 Author: John Smith and Linnan Zhu
+
+Author: Linnan Zhu and John Smith
+Affiliations: NTU SG and GitHub Collaboration Lab
+
 
 ## Introduction
 
