@@ -1,6 +1,6 @@
-# My Journal Paper
+# My Collaborative Journal Paper
 
-Author: Linnan Zhu
+Author: Linnan Zhu and John Smith
 
 ## Introduction
 
