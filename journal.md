@@ -13,3 +13,7 @@ This line was added after connecting to GitHub.
 ## Figures
 
 Figure 1 shows the workflow of our Git project.
+
+## Conclusions
+
+GitHub helps collaborators keep their work synchronized.
